@@ -150,7 +150,7 @@ Your output should show actual field values, not a default output such as `Team@
 
 ## 7. Submit
 
-Push **all three Java files** to the existing public GitHub repository named **`CustomClass`**. They must compile **together**. Put both partners' names in a comment at the top of the original class.
+Push **all three Java files** to the existing public GitHub repository named **`CustomClass`**. They must compile **together**.
 
 ## Rubric (15 points)
 
