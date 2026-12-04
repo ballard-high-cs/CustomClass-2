@@ -96,7 +96,7 @@ Write a `public String toString()` method in **both** the original class and you
 Example in `Player.java`:
 
 ```java
-@Override
+@Override // this is an optional annotation. Will be explained later
 public String toString() {
     return "Player: " + name;
 }
@@ -105,7 +105,7 @@ public String toString() {
 Example in `Team.java`:
 
 ```java
-@Override
+@Override // this is an optional annotation. Will be explained later
 public String toString() {
     return "Team: " + name + " | Wins: " + wins
          + " | Losses: " + losses
